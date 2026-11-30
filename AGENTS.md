@@ -10,7 +10,7 @@ README.md is the user documentation; keep it and this file in step.
 
 | Path | Purpose |
 | --- | --- |
-| `app/webapp/` | The source of the BSP: `cc/Extension.js` (loaded by abap2UI5 from the reserved resourceRoot `z2ui5_ccc`), `cc/Example.js`, `css/style.css`, `Util.js`, `index.html` |
+| `app/webapp/` | The source of the BSP: `cc/Extension.js` (loaded by abap2UI5 from the reserved resourceRoot `z2ui5_ccc`), `cc/Example.js`, `css/style.css`, `css/icons.css`, `Util.js`, `index.html` |
 | `tools/app2bsp.mjs` | Generates `src/01/` from `app/webapp/`: a BSP page per file, the UI5 repository path mapping, the page directory and the two ICF nodes. The same file, byte for byte, as in abap2UI5-addons/custom-controls - the BSP name, text and ICF parent GUIDs are `config.bsp` in `package.json` |
 | `src/01/` | The BSP `Z2UI5_CCC` and its ICF nodes - **generated**, never edited |
 | `src/z2ui5_cl_ccc.clas.abap` | The ABAP helper the apps call |

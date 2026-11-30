@@ -21,6 +21,7 @@ separate because it fetches the 7.02 dependencies and takes a minute.
 | Gate | What it proves |
 | --- | --- |
 | `npm run lint` | abaplint over `src/` |
+| `npm run check:cloud` | abaplint over `src/` against ABAP Cloud (`.github/abaplint/abap_cloud.jsonc`) |
 | `npm run check:js` | every script under `app/webapp/` parses |
 | `npm run check:bsp` | the BSP under `src/01/` is what `npm run app2bsp` generates from `app/webapp/` - never edit it by hand |
 | `npm run check:702` | a scratch copy of `src/` in `build/702`, downported and linted with `.github/abaplint/abap_702.jsonc` - what the branch `702` ships still activates on 7.02; `src/` is never rewritten |
