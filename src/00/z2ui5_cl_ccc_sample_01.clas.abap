@@ -31,7 +31,8 @@ CLASS z2ui5_cl_ccc_sample_01 DEFINITION
       END OF ty_s_row.
     TYPES ty_t_row TYPE STANDARD TABLE OF ty_s_row WITH EMPTY KEY.
 
-    " ONLY bound data here - PUBLIC attributes are serialized every roundtrip
+    " PUBLIC attributes are serialized every roundtrip: t_row is bound,
+    " descending is the sort state the SORT event toggles
     DATA t_row       TYPE ty_t_row.
     DATA descending  TYPE abap_bool.
 
