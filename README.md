@@ -361,7 +361,7 @@ system demands it, but keep the resourceRoot.
 | `src/00/z2ui5_cl_ccc_sample_00.clas.abap` | installation check app |
 | `src/00/z2ui5_cl_ccc_sample_01.clas.abap` | the customer example: icons, row colours, column-sort header |
 | `app/webapp/css/icons.css` | the customer example's icon font (base64 data URI) |
-| `tools/app2bsp.mjs` | `app/webapp` → the abapGit BSP artefacts under `src/01`; the same file as in abap2UI5-addons/custom-controls, the BSP name, text and ICF parent nodes come from `config.bsp` in `package.json` |
+| `tools/app2bsp.mjs` | `app/webapp` → the abapGit BSP artefacts under `src/01`; the BSP name, text and ICF parent nodes come from `config.bsp` in `package.json` |
 
 ## Development
 
