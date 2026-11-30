@@ -10,8 +10,8 @@ README.md is the user documentation; keep it and this file in step.
 
 | Path | Purpose |
 | --- | --- |
-| `app/webapp/` | The source of the BSP: `cc/Extension.js` (loaded by abap2UI5 from the reserved resourceRoot `z2ui5_ccc`), `cc/Example.js`, `css/style.css`, `Util.js`, `index.html` |
-| `tools/app2bsp.mjs` | Generates `src/01/` from `app/webapp/`: a BSP page per file, the UI5 repository path mapping, the page directory and the two ICF nodes. The same file, byte for byte, as in abap2UI5-addons/custom-controls - the BSP name, text and ICF parent GUIDs are `config.bsp` in `package.json` |
+| `app/webapp/` | The source of the BSP: `cc/Extension.js` (loaded by abap2UI5 from the reserved resourceRoot `z2ui5_ccc`), `cc/Example.js`, `css/style.css`, `css/icons.css`, `Util.js`, `index.html` |
+| `tools/app2bsp.mjs` | Generates `src/01/` from `app/webapp/`: a BSP page per file, the UI5 repository path mapping, the page directory and the two ICF nodes. The BSP name, text and ICF parent GUIDs are `config.bsp` in `package.json` |
 | `src/01/` | The BSP `Z2UI5_CCC` and its ICF nodes - **generated**, never edited |
 | `src/z2ui5_cl_ccc.clas.abap` | The ABAP helper the apps call |
 | `src/00/` | The sample app `z2ui5_cl_ccc_sample_00` |
@@ -48,9 +48,8 @@ it anonymous - no customer name, namespace or system anywhere.
   there, so `app2bsp` refuses it with the file and line, as it refuses a file
   that is not UTF-8 text. Keep every line of `app/webapp/` at most 255
   characters long.
-- **`tools/app2bsp.mjs` is shared with custom-controls**: change it there and
-  here together, and keep it identical; per-repository values belong in
-  `config.bsp`. `app/webapp/Util.js` mirrors the helpers of custom-controls'
+- **Per-installation values of `tools/app2bsp.mjs` belong in `config.bsp`**
+  of `package.json`, not in the script. `app/webapp/Util.js` mirrors the helpers of custom-controls'
   `cc/Util.js` of the same name (loadScript/loadStyle with an optional
   integrity hash, isDestroyed with the pre-1.93 fallback).
 - **UI5 1.71 is the floor**, as everywhere in abap2UI5: no module or API newer

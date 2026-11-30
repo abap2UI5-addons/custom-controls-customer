@@ -53,9 +53,9 @@ CLASS z2ui5_cl_ccc DEFINITION
     "!
     "! Renders nothing visible. It is what makes the browser load
     "! <em>z2ui5_ccc/cc/Extension.js</em>, which registers the resource roots,
-    "! UI5 libraries, icon fonts and stylesheets declared there - so add it to
-    "! every view that relies on any of them, before the controls that use
-    "! them. Adding it twice is harmless; the installation runs once per page.
+    "! UI5 libraries, icon fonts, icons and stylesheets declared there - so add
+    "! it to every view that relies on any of them, before the controls that
+    "! use them. Adding it twice is harmless; the installation runs once per page.
     "!
     "! @parameter view   | the builder positioned at the parent element
     "! @parameter result | the unchanged view builder, for chaining

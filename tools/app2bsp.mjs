@@ -5,12 +5,9 @@
 // a BSP page, plus the UI5 repository path mapping and the page directory
 // (<bsp>.wapa.xml) the abapGit WAPA deserializer reads.
 //
-// This file is the same, byte for byte, in abap2UI5-addons/custom-controls
-// (the BSP Z2UI5_CCI) and abap2UI5-addons/custom-controls-customer (Z2UI5_CCC
-// and every customer fork of it): what differs between the two - the BSP name,
-// its description and the GUIDs of its ICF parent nodes - is read from
-// package.json, `config.bsp`. Change it in one repository, copy it to the
-// other.
+// What differs per installation - the BSP name, its description and the
+// GUIDs of its ICF parent nodes - is read from package.json, `config.bsp`, so
+// a customer fork changes the configuration, not this file.
 //
 // Run: npm run app2bsp - and commit what it writes. CI regenerates and fails
 // on a diff, so a stale page can never ship old JavaScript unnoticed.
@@ -59,9 +56,9 @@ const ICF_NAME_WIDTH = 15;
 // went in - a minified library or a base64 string is broken in the middle of a
 // token. So it is refused here rather than discovered as a broken control on a
 // customer's system. Break such a line where the syntax allows it: a long
-// base64 string in CSS may continue on the next line after a `\`, and in
-// custom-controls tools/wrap-lines.mjs breaks the vendored libraries at points
-// the JavaScript and CSS grammars treat as whitespace.
+// base64 string in CSS may continue on the next line after a `\`, and a
+// minified library can be broken at points the JavaScript and CSS grammars
+// treat as whitespace.
 const LINE_WIDTH = 255;
 
 // SAP validates a BSP page name on import, and a rejected one fails the whole
@@ -211,7 +208,7 @@ function buildWapaXml(pages) {
       "    <SECURITY>X</SECURITY>",
       "    <ORIGLANG>E</ORIGLANG>",
       "    <MODIFLANG>E</MODIFLANG>",
-      `    <TEXT>${BSP_TEXT}</TEXT>`,
+      `    <TEXT>${escapeXml(BSP_TEXT)}</TEXT>`,
       "   </ATTRIBUTES>",
       "   <PAGES>",
       ...sorted.map(buildPageItem),
@@ -240,7 +237,7 @@ function buildSicfXml(url) {
       "   <ICFDOCU>",
       `    <ICF_NAME>${BSP}</ICF_NAME>`,
       "    <ICF_LANGU>E</ICF_LANGU>",
-      `    <ICF_DOCU>${BSP_TEXT}</ICF_DOCU>`,
+      `    <ICF_DOCU>${escapeXml(BSP_TEXT)}</ICF_DOCU>`,
       "   </ICFDOCU>",
       "  </asx:values>",
       " </asx:abap>",

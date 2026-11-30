@@ -145,7 +145,8 @@ app/webapp/
 │   ├── Extension.js    THE FILE YOU EDIT - the five config lists
 │   └── Example.js      a template custom control
 └── css/
-    └── style.css       your CSS
+    ├── style.css       your CSS
+    └── icons.css       the customer example's icon font (base64 data URI)
 ```
 
 The BSP page format sets the limits below, and `app2bsp` checks them, failing
@@ -177,7 +178,7 @@ const ICON_FONTS = [{
   fontFamily: "MyCustomFontFamily",
   collectionName: "my-icons",
   fontURI: Util.url("fonts"),
-  metadata: { Regal: "e910", Stapler: "e917" },
+  metadata: { Regal: "e910", Stapler: "e915" },
 }];
 
 const STYLESHEETS = [Util.url("css/style.css")];
@@ -285,7 +286,8 @@ BSP pages are **text**. A `.woff2`, `.ttf` or `.png` cannot be committed under
 ways work:
 
 * **base64 data URI in CSS** — for a single icon font this is the simplest
-  path, because a data URI *is* text and rides along in `css/style.css`:
+  path, because a data URI *is* text and rides along in a stylesheet such as
+  `css/icons.css`:
 
   ```css
   @font-face {
@@ -352,14 +354,14 @@ system demands it, but keep the resourceRoot.
 
 | Artefact | Purpose |
 |---|---|
-| `app/webapp/cc/Extension.js` | the bootstrap element — resource roots, libraries, icon fonts, stylesheets |
+| `app/webapp/cc/Extension.js` | the bootstrap element — resource roots, libraries, icon fonts, icons, stylesheets |
 | `app/webapp/cc/Example.js` | a template custom control (property, event, renderer) |
 | `app/webapp/Util.js` | `url`, `loadStyle`, `loadScript` (both take an optional Subresource Integrity hash for a CDN file), `logError`, `isDestroyed` |
 | `src/z2ui5_cl_ccc.clas.abap` | ABAP side — `xmlns( )`, `render( )`, `example( )`, `tag( )` |
 | `src/00/z2ui5_cl_ccc_sample_00.clas.abap` | installation check app |
 | `src/00/z2ui5_cl_ccc_sample_01.clas.abap` | the customer example: icons, row colours, column-sort header |
 | `app/webapp/css/icons.css` | the customer example's icon font (base64 data URI) |
-| `tools/app2bsp.mjs` | `app/webapp` → the abapGit BSP artefacts under `src/01`; the same file as in abap2UI5-addons/custom-controls, the BSP name, text and ICF parent nodes come from `config.bsp` in `package.json` |
+| `tools/app2bsp.mjs` | `app/webapp` → the abapGit BSP artefacts under `src/01`; the BSP name, text and ICF parent nodes come from `config.bsp` in `package.json` |
 
 ## Development
 

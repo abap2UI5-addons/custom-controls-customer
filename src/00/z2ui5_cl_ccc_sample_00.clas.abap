@@ -81,8 +81,8 @@ CLASS z2ui5_cl_ccc_sample_00 IMPLEMENTATION.
     )->end( ).
 
     " The bootstrap element: registers the resource roots, libraries, icon
-    " fonts and stylesheets declared in app/webapp/cc/Extension.js. Add it
-    " before the controls that depend on any of them.
+    " fonts, icons and stylesheets declared in app/webapp/cc/Extension.js.
+    " Add it before the controls that depend on any of them.
     z2ui5_cl_ccc=>render( page ).
 
     DATA(box) = page->ele( `VBox`
