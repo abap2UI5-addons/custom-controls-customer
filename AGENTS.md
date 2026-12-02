@@ -15,7 +15,6 @@ README.md is the user documentation; keep it and this file in step.
 | `src/01/` | The BSP `Z2UI5_CCC` and its ICF nodes - **generated**, never edited |
 | `src/z2ui5_cl_ccc.clas.abap` | The ABAP helper the apps call |
 | `src/00/` | The sample app `z2ui5_cl_ccc_sample_00` |
-| `site/` | The documentation site (VitePress) - https://abap2ui5-addons.github.io/custom-controls-customer/ |
 
 ## A template, forked per customer
 
@@ -61,7 +60,6 @@ it anonymous - no customer name, namespace or system anywhere.
 npm ci
 npm run check   # abaplint (Standard and Cloud), the scripts parse, the BSP is up to date
 npm run check:702   # a scratch copy of src/ downported to 7.02 and linted
-npm run site    # the documentation site into build/site
 ```
 
 ## CI
@@ -86,7 +84,7 @@ pinned by commit in the `uses:` lines and moved by `bump-deps`):
   to the branch `702`, then abaplint on that branch
   (`.github/abaplint/abap_702.jsonc`). Never commit to `702` by hand.
 * `build-rename` (manual) - pushes the renamed branch `rename_<name>`.
-* `deploy-pages`, `bump-deps` (monthly; the template pin moves only with the
+* `bump-deps` (monthly; the template pin moves only with the
   `DEPS_TOKEN` secret). No sibling addon, so no `.github/deps.json`.
 
 ## Namespace rename
