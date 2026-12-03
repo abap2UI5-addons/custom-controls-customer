@@ -1,6 +1,6 @@
 # AGENTS.md
 
-custom-controls-customer is a **template**: a customer copies it, puts their
+customer-frontend-extension is a **template**: a customer copies it, puts their
 own frontend artefacts (a UI5 library, an icon font, CSS, a custom control)
 under `app/webapp/`, generates the BSP `Z2UI5_CCC` from them and installs it
 with abapGit next to abap2UI5 - no change to the framework or its frontend BSP.
@@ -65,7 +65,7 @@ npm run check:702   # a scratch copy of src/ downported to 7.02 and linted
 ## CI
 
 CI comes from the shared CI template of abap2UI5-addons (reusable workflows in
-[rap-ext](https://github.com/abap2UI5-addons/rap-ext/blob/main/.github/ci/README.md),
+[rap-runtime](https://github.com/abap2UI5-addons/rap-runtime/blob/main/.github/ci/README.md),
 pinned by commit in the `uses:` lines and moved by `bump-deps`):
 
 * `ci` - on every push to `main`, every pull request, weekly and by hand,

@@ -1,12 +1,12 @@
-# custom-controls-customer
+# customer-frontend-extension
 
 [![abap2UI5-addons](https://img.shields.io/badge/abap2UI5--addons-template-1873b4)](https://github.com/abap2UI5-addons)
 [![ABAP](https://img.shields.io/badge/ABAP-Standard%20%E2%89%A5%207.50%20%7C%207.02-blue)](#installation)
 [![abap2UI5](https://img.shields.io/badge/requires-abap2UI5-blue)](https://github.com/abap2UI5/abap2UI5)
-[![License](https://img.shields.io/github/license/abap2UI5-addons/custom-controls-customer)](LICENSE)
+[![License](https://img.shields.io/github/license/abap2UI5-addons/customer-frontend-extension)](LICENSE)
 <br>
-[![CI](https://img.shields.io/github/actions/workflow/status/abap2UI5-addons/custom-controls-customer/ci.yaml?branch=main&label=CI)](https://github.com/abap2UI5-addons/custom-controls-customer/actions/workflows/ci.yaml)
-[![ABAP 7.02](https://img.shields.io/github/actions/workflow/status/abap2UI5-addons/custom-controls-customer/ci-702.yaml?branch=main&label=ABAP%207.02)](https://github.com/abap2UI5-addons/custom-controls-customer/actions/workflows/ci-702.yaml)
+[![CI](https://img.shields.io/github/actions/workflow/status/abap2UI5-addons/customer-frontend-extension/ci.yaml?branch=main&label=CI)](https://github.com/abap2UI5-addons/customer-frontend-extension/actions/workflows/ci.yaml)
+[![ABAP 7.02](https://img.shields.io/github/actions/workflow/status/abap2UI5-addons/customer-frontend-extension/ci-702.yaml?branch=main&label=ABAP%207.02)](https://github.com/abap2UI5-addons/customer-frontend-extension/actions/workflows/ci-702.yaml)
 
 **A template repository for your own frontend artefacts in abap2UI5.** A UI5
 reuse library, an icon font, corporate CSS, a custom control — served to
