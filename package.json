@@ -1,17 +1,17 @@
 {
-  "name": "custom-controls-customer",
+  "name": "customer-frontend-extension",
   "version": "0.0.1",
   "private": true,
   "description": "Template for customer-owned frontend artefacts served to abap2UI5",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/abap2UI5-addons/custom-controls-customer.git"
+    "url": "git+https://github.com/abap2UI5-addons/customer-frontend-extension.git"
   },
   "bugs": {
-    "url": "https://github.com/abap2UI5-addons/custom-controls-customer/issues"
+    "url": "https://github.com/abap2UI5-addons/customer-frontend-extension/issues"
   },
-  "homepage": "https://github.com/abap2UI5-addons/custom-controls-customer#readme",
+  "homepage": "https://github.com/abap2UI5-addons/customer-frontend-extension#readme",
   "type": "module",
   "scripts": {
     "app2bsp": "node tools/app2bsp.mjs",
